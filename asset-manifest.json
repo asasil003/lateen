@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/lateen/static/css/main.2707fd12.css",
+    "main.js": "/lateen/static/js/main.fcc51710.js",
+    "static/media/12.png": "/lateen/static/media/12.e24fdd7d9edea4e545dd.png",
+    "static/media/18.png": "/lateen/static/media/18.07ce9fd5a69970a959ce.png",
+    "static/media/10.png": "/lateen/static/media/10.d3945186590f860983bd.png",
+    "static/media/21.png": "/lateen/static/media/21.80bd22d7e8ce73248182.png",
+    "static/media/7.png": "/lateen/static/media/7.80bd22d7e8ce73248182.png",
+    "static/media/6.png": "/lateen/static/media/6.889b0f6deb5c401767b1.png",
+    "static/media/19.png": "/lateen/static/media/19.8e03cf593a695b1401ff.png",
+    "static/media/5.png": "/lateen/static/media/5.8e03cf593a695b1401ff.png",
+    "static/media/9.png": "/lateen/static/media/9.ee8ffcc7f4b5feea53de.png",
+    "static/media/13.png": "/lateen/static/media/13.652a0f2408065266c24a.png",
+    "static/media/22.png": "/lateen/static/media/22.7b6436a14fbaab88bf93.png",
+    "static/media/8.png": "/lateen/static/media/8.7b6436a14fbaab88bf93.png",
+    "static/media/20.png": "/lateen/static/media/20.f04e3c6d8bb28965e14a.png",
+    "static/media/11.png": "/lateen/static/media/11.ed236d130f46ce3c27b8.png",
+    "static/media/17.png": "/lateen/static/media/17.c9022cd0811da12f0fdc.png",
+    "static/media/14.png": "/lateen/static/media/14.8634d9622b66c88e9121.png",
+    "static/media/15.png": "/lateen/static/media/15.c52079afac22ac0162fd.png",
+    "static/media/16.png": "/lateen/static/media/16.cf75131597dd0888798c.png",
+    "static/media/3.png": "/lateen/static/media/3.18e8615f20acc0beba4f.png",
+    "static/media/2.png": "/lateen/static/media/2.8a84480bbab00ffdc2b4.png",
+    "static/media/1.png": "/lateen/static/media/1.69cae8267587aa0084bb.png",
+    "static/media/4.png": "/lateen/static/media/4.8417addc8fc3df0cbe64.png",
+    "static/media/Logo.png": "/lateen/static/media/Logo.74a872b43ff6a29c22bd.png",
+    "index.html": "/lateen/index.html",
+    "main.2707fd12.css.map": "/lateen/static/css/main.2707fd12.css.map",
+    "main.fcc51710.js.map": "/lateen/static/js/main.fcc51710.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2707fd12.css",
+    "static/js/main.fcc51710.js"
+  ]
+}
