@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="100%" height="100%" fill="#fffaf6"/>
+  <g fill="#f7b267">
+    <circle cx="250" cy="300" r="90"/>
+    <circle cx="400" cy="260" r="140"/>
+    <circle cx="560" cy="320" r="90"/>
+  </g>
+  <text x="50%" y="680" font-size="48" text-anchor="middle" fill="#6b3f2b" font-family="Arial">Product 7</text>
+</svg>

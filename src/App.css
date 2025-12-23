@@ -1,38 +1,193 @@
-.App {
-  text-align: center;
+:root{
+  --muted:#8b8b85;
+  --accent:#0f3f36;
+}
+body{
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: #fbfbf6;
+  color: #222;
+}
+.site-logo{
+  height:56px;
+}
+.site-header .nav-link{
+  color:var(--muted);
+  margin-right:1rem;
+}
+.site-header .nav-link.active{
+  color:var(--accent);
+  font-weight:600;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Make active header/nav link visually underlined (SHOP) */
+header .nav .nav-link.active{
+  color:var(--accent) !important;
+  font-weight:700;
+  padding-bottom:6px;
+  border-bottom:3px solid var(--accent);
+  border-radius:2px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Ensure nav links don't cause layout shift when underlined */
+header .nav .nav-link{
+  margin:0 0.6rem;
+}
+.product-card{position:relative;overflow:hidden}
+.product-card img{object-fit:cover;width:100%}
+.product-card .image-wrap{height:260px;overflow:hidden}
+.product-card .image-wrap img{height:100%;width:100%;object-fit:cover}
+.tag-badge{top:8px;left:8px;padding:.35rem .6rem;border-radius:.25rem}
+.price{font-weight:700;color:var(--accent)}
+.old-price{font-weight:400;color:#888;text-decoration:line-through;margin-left:8px;font-size:.85em}
+.product-card .card-body{background:#fff;padding-bottom:1rem}
+
+/* promo bar */
+.promo-bar{background:#cfe8df;color:#123f36;font-weight:600}
+
+/* categories */
+.category-img{width:88px;height:88px;object-fit:cover;border-radius:50%;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.category-item{width:120px;flex:0 0 auto}
+
+/* keep arrows at ends: prevent wrapping and allow horizontal scroll */
+.category-row > .d-flex{flex-wrap:nowrap;overflow-x:auto;padding:8px 0}
+.category-row > .d-flex::-webkit-scrollbar{height:6px}
+.category-row > .d-flex::-webkit-scrollbar-thumb{background:rgba(0,0,0,0.08);border-radius:4px}
+
+/* category arrows */
+.category-arrow button{border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.category-arrow .arrow-icon{height:18px;transform:rotate(0deg)}
+
+/* right arrow: don't rotate */
+.category-arrow-right .arrow-icon{transform:rotate(180deg)}
+
+/* filters */
+.filters-row{background:transparent}
+
+/* footer */
+.footer-light{background:#f3ebe2;padding:2rem}
+
+@media (min-width: 768px){
+  .product-card img{height:200px}
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* footer compact */
+.site-footer h6{font-size:.9rem}
+
+/* small tweaks */
+.container{max-width:1180px}
+
+/* Footer styles */
+.site-footer{background:#f3ebe2}
+.site-footer h6{font-weight:700;letter-spacing:3px;color:#1f1f1f}
+.site-footer ul li{padding:8px 0}
+.newsletter-input{gap:8px}
+.newsletter-input input{border-radius:4px 0 0 4px;border:1px solid #cfc6bf;padding:8px}
+.btn-newsletter{background:#fff;border:1px solid #cfc6bf;padding:6px 10px;border-radius:0 4px 4px 0}
+.btn-newsletter img{display:block}
+.payment-icons img{opacity:0.95}
+.site-footer hr{border-color:#e6ddd4}
+
+@media (max-width:767px){
+  .newsletter-input input{width:100%}
+  .btn-newsletter{margin-left:8px}
 }
 
-.App-link {
-  color: #61dafb;
+/* filter modal */
+.filter-modal-backdrop{
+  position:fixed;top:0;left:0;right:0;bottom:0;
+  background:rgba(0,0,0,0.4);
+  z-index:1000;
+  overflow:auto
+}
+.filter-modal-panel{
+  background:#f8f4f0;
+  width:100%;max-width:400px;
+  margin:0 auto;
+  padding:2rem;
+  position:relative;
+  border-radius:0;
+  max-height:90vh;
+  overflow-y:auto
+}
+.filter-modal-panel .close-btn{
+  position:absolute;top:16px;right:16px;
+  background:#b0b0b0;color:#fff;border:none;
+  border-radius:50%;width:36px;height:36px;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;font-size:20px
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.filter-section{margin-bottom:2rem}
+.filter-title{
+  font-size:14px;font-weight:700;
+  letter-spacing:2px;
+  margin-bottom:1rem;
+  padding-bottom:0.5rem;
+  border-bottom:1px solid #ddd
 }
+
+.filter-categories-list{
+  list-style:none;padding:0;margin:0
+}
+.filter-categories-list li{
+  padding:0.5rem 0;
+  font-size:14px;color:#222;
+  cursor:pointer;
+  transition:color 0.2s
+}
+.filter-categories-list li:hover{color:var(--accent)}
+
+.price-sliders{
+  position:relative;margin:1rem 0
+}
+.price-slider{
+  width:100%;height:6px;
+  background:#ddd;border-radius:5px;
+  outline:none;
+  -webkit-appearance:none;
+  appearance:none
+}
+.price-slider::-webkit-slider-thumb{
+  -webkit-appearance:none;
+  appearance:none;
+  width:20px;height:20px;
+  background:#222;border-radius:50%;cursor:pointer
+}
+.price-slider::-moz-range-thumb{
+  width:20px;height:20px;
+  background:#222;border-radius:50%;cursor:pointer;border:none
+}
+.price-label{
+  font-size:13px;color:#666;margin-top:0.5rem
+}
+
+.color-swatches{
+  display:flex;flex-wrap:wrap;gap:12px
+}
+.color-swatch{
+  width:48px;height:48px;
+  border-radius:50%;border:2px solid transparent;
+  cursor:pointer;transition:all 0.2s
+}
+.color-swatch:hover{transform:scale(1.1)}
+.color-swatch.selected{
+  border:3px solid #222;box-shadow:0 0 8px rgba(0,0,0,0.2)
+}
+
+/* login modal */
+.login-panel{max-width:380px}
+.login-title{
+  font-size:20px;font-weight:700;
+  text-align:center;margin-bottom:1.5rem
+}
+.login-form .form-label{
+  font-size:13px;font-weight:600;color:#222;margin-bottom:0.4rem
+}
+.login-form .form-control{
+  border:1px solid #ddd;border-radius:4px;
+  padding:0.6rem 0.8rem;font-size:13px
+}
+.login-form .form-control:focus{
+  border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,63,54,0.1)
+}
+
